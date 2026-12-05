@@ -5,7 +5,7 @@ Thanks for helping build an open music agent.
 ## Setup
 
 ```bash
-git clone https://github.com/AadilMarya/dawn-core
+git clone https://github.com/AadilMarya/session-rider-sdk
 cd dawn-core
 uv sync --all-packages --extra dev
 uv run pytest

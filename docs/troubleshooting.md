@@ -33,8 +33,8 @@ Provider SDKs are extras:
 
 ```bash
 pip install \
-  "dawn-osc @ https://github.com/AadilMarya/dawn-core/releases/download/v0.1.0/dawn_osc-0.1.0-py3-none-any.whl" \
-  "dawn-core[openai] @ https://github.com/AadilMarya/dawn-core/releases/download/v0.1.0/dawn_core-0.1.0-py3-none-any.whl"
+  "dawn-osc @ https://github.com/AadilMarya/session-rider-sdk/releases/download/v0.1.0/dawn_osc-0.1.0-py3-none-any.whl" \
+  "dawn-core[openai] @ https://github.com/AadilMarya/session-rider-sdk/releases/download/v0.1.0/dawn_core-0.1.0-py3-none-any.whl"
 ```
 
 Swap `[openai]` for `[anthropic]`, `[google]`, `[ollama]` or `[all]`.
@@ -46,16 +46,16 @@ because the agent depends on the transport:
 
 ```bash
 pip install \
-  "dawn-osc @ https://github.com/AadilMarya/dawn-core/releases/download/v0.1.0/dawn_osc-0.1.0-py3-none-any.whl" \
-  "dawn-core @ https://github.com/AadilMarya/dawn-core/releases/download/v0.1.0/dawn_core-0.1.0-py3-none-any.whl"
+  "dawn-osc @ https://github.com/AadilMarya/session-rider-sdk/releases/download/v0.1.0/dawn_osc-0.1.0-py3-none-any.whl" \
+  "dawn-core @ https://github.com/AadilMarya/session-rider-sdk/releases/download/v0.1.0/dawn_core-0.1.0-py3-none-any.whl"
 ```
 
 From a checkout of the repository:
 
 ```bash
 pip install \
-  "dawn-osc @ git+https://github.com/AadilMarya/dawn-core.git#subdirectory=dawn_osc" \
-  "dawn-core @ git+https://github.com/AadilMarya/dawn-core.git#subdirectory=dawn_core"
+  "dawn-osc @ git+https://github.com/AadilMarya/session-rider-sdk.git#subdirectory=dawn_osc" \
+  "dawn-core @ git+https://github.com/AadilMarya/session-rider-sdk.git#subdirectory=dawn_core"
 ```
 
 ## `address is not in the DAWN catalog`

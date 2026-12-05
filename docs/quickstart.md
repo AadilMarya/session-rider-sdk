@@ -8,8 +8,8 @@ Requires Python 3.11+.
 
 ```bash
 pip install \
-  "dawn-osc @ https://github.com/AadilMarya/dawn-core/releases/download/v0.1.0/dawn_osc-0.1.0-py3-none-any.whl" \
-  "dawn-core[openai] @ https://github.com/AadilMarya/dawn-core/releases/download/v0.1.0/dawn_core-0.1.0-py3-none-any.whl"
+  "dawn-osc @ https://github.com/AadilMarya/session-rider-sdk/releases/download/v0.1.0/dawn_osc-0.1.0-py3-none-any.whl" \
+  "dawn-core[openai] @ https://github.com/AadilMarya/session-rider-sdk/releases/download/v0.1.0/dawn_core-0.1.0-py3-none-any.whl"
 ```
 
 Use `[anthropic]`, `[google]`, `[ollama]` or `[all]` for other providers. The base install
@@ -21,8 +21,8 @@ The release is not on PyPI yet. From a checkout of the repository:
 
 ```bash
 pip install \
-  "dawn-osc @ git+https://github.com/AadilMarya/dawn-core.git#subdirectory=dawn_osc" \
-  "dawn-core[openai] @ git+https://github.com/AadilMarya/dawn-core.git#subdirectory=dawn_core"
+  "dawn-osc @ git+https://github.com/AadilMarya/session-rider-sdk.git#subdirectory=dawn_osc" \
+  "dawn-core[openai] @ git+https://github.com/AadilMarya/session-rider-sdk.git#subdirectory=dawn_core"
 ```
 
 ## 2. Install the Remote Script

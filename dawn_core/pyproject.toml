@@ -18,8 +18,8 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/AadilMarya/dawn-core"
-Documentation = "https://github.com/AadilMarya/dawn-core#readme"
+Repository = "https://github.com/AadilMarya/session-rider-sdk"
+Documentation = "https://github.com/AadilMarya/session-rider-sdk#readme"
 
 [project.optional-dependencies]
 openai = ["pydantic-ai-slim[openai]"]
