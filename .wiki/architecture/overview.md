@@ -33,7 +33,8 @@ app is a host that embeds the library.
 - Workspace Python: `.python-version` pins 3.12; both packages declare `requires-python =
   ">=3.11"`.
 - Versions: both distributions are **0.1.0** — the public baseline. The repository is
-  public at `github.com/AadilMarya/dawn-core`; the release is tagged `v0.1.0`
+  public at `github.com/AadilMarya/session-rider-sdk` (renamed from `dawn-core` on
+  2026-12-05, ADR-0017; the old URL redirects); the release is tagged `v0.1.0`
   (2026-10-19). The open surface is a fork of the upstream OSC control surface; the
   private surface lives in the private DAWN app repo, not here.
 - Remotes: `origin` is the public repository, `internal` is the private one that keeps

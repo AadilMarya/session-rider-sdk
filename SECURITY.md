@@ -7,7 +7,7 @@ The latest release receives security fixes.
 ## Reporting
 
 Open a private security advisory on GitHub:
-<https://github.com/AadilMarya/dawn-core/security/advisories/new>
+<https://github.com/AadilMarya/session-rider-sdk/security/advisories/new>
 
 Do not open a public issue. Include the version, a minimal reproduction, and the impact.
 

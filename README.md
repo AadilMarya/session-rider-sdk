@@ -1,17 +1,22 @@
-# DAWN Core
+# Session Rider SDK
 
-[![CI](https://github.com/AadilMarya/dawn-core/actions/workflows/ci.yml/badge.svg)](https://github.com/AadilMarya/dawn-core/actions/workflows/ci.yml)
+[![CI](https://github.com/AadilMarya/session-rider-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/AadilMarya/session-rider-sdk/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 **An open-source AI music agent for Ableton Live.**
 
-DAWN Core is the agent itself: a producer's taste, a curated set of Ableton tools, and a
+Session Rider SDK (formerly DAWN Core) is the agent itself: a producer's taste, a curated set of Ableton tools, and a
 consent-gated session that verifies every write. It is a library, not a UI. Embed it in your
 own app, run it from a notebook, or use it as the base for a music agent of your own.
 
-The DAWN desktop app is the reference host this library is built for; any Python app can
-embed it the same way.
+The [Session Rider](https://maryalabs.io) desktop app is the reference host this library is
+built for; any Python app can embed it the same way.
+
+> **Naming.** The project was renamed from DAWN Core. The package names (`dawn-core`,
+> `dawn-osc`), the import (`dawn_core`), the `DAWN` control surface in Live, the
+> `~/.dawn` runtime folder and the `DAWN_CORE_*` environment variables are unchanged, so
+> existing installs keep working. Links to the old `dawn-core` repository redirect here.
 
 ```python
 import asyncio
@@ -48,8 +53,8 @@ Requires Python 3.11+.
 
 ```bash
 pip install \
-  "dawn-osc @ https://github.com/AadilMarya/dawn-core/releases/download/v0.1.0/dawn_osc-0.1.0-py3-none-any.whl" \
-  "dawn-core[openai] @ https://github.com/AadilMarya/dawn-core/releases/download/v0.1.0/dawn_core-0.1.0-py3-none-any.whl"
+  "dawn-osc @ https://github.com/AadilMarya/session-rider-sdk/releases/download/v0.1.0/dawn_osc-0.1.0-py3-none-any.whl" \
+  "dawn-core[openai] @ https://github.com/AadilMarya/session-rider-sdk/releases/download/v0.1.0/dawn_core-0.1.0-py3-none-any.whl"
 ```
 
 `dawn-core` and `dawn-osc` are two distributions, and the agent depends on the transport —
@@ -59,13 +64,13 @@ The release is not on PyPI yet. From a checkout of the repository:
 
 ```bash
 pip install \
-  "dawn-osc @ git+https://github.com/AadilMarya/dawn-core.git#subdirectory=dawn_osc" \
-  "dawn-core[openai] @ git+https://github.com/AadilMarya/dawn-core.git#subdirectory=dawn_core"
+  "dawn-osc @ git+https://github.com/AadilMarya/session-rider-sdk.git#subdirectory=dawn_osc" \
+  "dawn-core[openai] @ git+https://github.com/AadilMarya/session-rider-sdk.git#subdirectory=dawn_core"
 ```
 
 ### Install the Remote Script
 
-DAWN Core talks to Live through the `DAWN` control surface. Install it once:
+Session Rider SDK talks to Live through the `DAWN` control surface. Install it once:
 
 ```python
 from dawn_core import default_remote_scripts_dir, install_script

@@ -66,8 +66,8 @@ uv build --all-packages
 
   ```bash
   pip install \
-    "dawn-osc @ https://github.com/AadilMarya/dawn-core/releases/download/v0.1.0/dawn_osc-0.1.0-py3-none-any.whl" \
-    "dawn-core[openai] @ https://github.com/AadilMarya/dawn-core/releases/download/v0.1.0/dawn_core-0.1.0-py3-none-any.whl"
+    "dawn-osc @ https://github.com/AadilMarya/session-rider-sdk/releases/download/v0.1.0/dawn_osc-0.1.0-py3-none-any.whl" \
+    "dawn-core[openai] @ https://github.com/AadilMarya/session-rider-sdk/releases/download/v0.1.0/dawn_core-0.1.0-py3-none-any.whl"
   ```
 
   Both distributions are named because the agent depends on the transport. Installing

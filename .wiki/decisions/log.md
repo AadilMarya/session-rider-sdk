@@ -4,6 +4,31 @@
 
 ---
 
+## ADR-0017 — Rename the public repository to Session Rider SDK (2026-12-05)
+
+**Context.** The DAWN desktop app is now Session Rider 1.0. The public library still
+carried the old product name, and the Session Rider website links to it from its
+Developers section. `github.com/AadilMarya/session-rider` is already taken by a private
+repository.
+
+**Decision.** Rename `github.com/AadilMarya/dawn-core` to
+`github.com/AadilMarya/session-rider-sdk`. Rebrand the README and repository URLs. Keep the
+distribution names (`dawn-core`, `dawn-osc`), the `dawn_core` import, the `DAWN` control
+surface, the `~/.dawn` runtime folder and the `DAWN_*` environment variables.
+
+**Rationale.** GitHub redirects the old repository URL, git remotes and release
+downloads, so existing links and installs keep working. Renaming the packages, the import
+or the control surface would break every existing install and the app's editable
+`dawn-osc` path dependency; that belongs in a versioned release, not a docs change.
+
+**Consequences.** Docs and package metadata point at the new URL. The `v0.1.0` wheels keep
+their `dawn_*` filenames. A later release may rename the distributions, with a migration
+note.
+
+**Status.** Accepted. The rename is live on GitHub; this change updates the docs.
+
+---
+
 ## ADR-0016 — The public repository starts at 0.1.0 with a clean history (2026-10-19)
 
 **Context.** The internal repository's history held the private DAWN surface: the
